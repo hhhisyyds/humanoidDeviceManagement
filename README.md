@@ -1,0 +1,2 @@
+# humanoidDeviceManagement
+基于web的人形智能体设备管理系统设计与实现
